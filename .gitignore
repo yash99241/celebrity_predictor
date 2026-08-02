@@ -1,0 +1,4 @@
+data/
+upload/
+.venv/
+*.pkl
